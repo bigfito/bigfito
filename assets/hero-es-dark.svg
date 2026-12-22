@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+  <title id="title">Adolfo Orozco — Arquitecto de Soluciones Senior</title>
+  <desc id="desc">Adolfo Orozco. Arquitecto de Soluciones Senior. Ingeniería de Datos · Búsqueda e IA agéntica · Cloud. Búsqueda, datos y cloud: explicados a la dirección, construidos para producción.</desc>
+  <rect width="1280" height="340" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="1279" height="339" fill="none" stroke="#21262D" stroke-width="1"/>
+  <rect x="0" y="0" width="10" height="340" fill="#E0B15A"/>
+
+  <!-- Editorial geometric motif: nested rules and a measured grid, original artwork -->
+  <g fill="none" stroke="#E0B15A" stroke-opacity="0.28" stroke-width="1">
+    <circle cx="1128" cy="118" r="78"/>
+    <circle cx="1128" cy="118" r="52"/>
+    <circle cx="1128" cy="118" r="26"/>
+    <path d="M1128 28 V208"/>
+    <path d="M1038 118 H1218"/>
+  </g>
+  <g fill="#E0B15A" fill-opacity="0.55">
+    <circle cx="1128" cy="118" r="3.5"/>
+    <rect x="1046" y="228" width="8" height="8"/>
+    <rect x="1062" y="228" width="8" height="8" fill-opacity="0.28"/>
+    <rect x="1078" y="228" width="8" height="8" fill-opacity="0.28"/>
+    <rect x="1094" y="228" width="8" height="8"/>
+    <rect x="1110" y="228" width="8" height="8" fill-opacity="0.28"/>
+    <rect x="1126" y="228" width="8" height="8"/>
+    <rect x="1142" y="228" width="8" height="8" fill-opacity="0.28"/>
+    <rect x="1158" y="228" width="8" height="8"/>
+  </g>
+
+  <text x="48" y="58" fill="#A8B3C0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.6">PERFIL  ·  CIUDAD DE MÉXICO  ·  20+ AÑOS EN LATAM</text>
+  <text x="1232" y="58" fill="#A8B3C0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.4" text-anchor="end">01  /  PERFIL</text>
+
+  <text x="48" y="138" fill="#F0F3F6" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700">Adolfo Orozco</text>
+  <text x="48" y="178" fill="#E0B15A" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600">Arquitecto de Soluciones Senior</text>
+  <text x="48" y="214" fill="#F0F3F6" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20">Ingeniería de Datos   ·   Búsqueda e IA agéntica   ·   Cloud</text>
+
+  <line x1="48" y1="242" x2="980" y2="242" stroke="#30363D" stroke-width="1"/>
+  <rect x="48" y="238" width="28" height="8" fill="#E0B15A"/>
+
+  <text x="48" y="286" fill="#A8B3C0" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20">Búsqueda, datos y cloud: explicados a la dirección, construidos para producción.</text>
+</svg>
